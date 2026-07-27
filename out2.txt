@@ -1,0 +1,12 @@
+Test column 'image': NOT FOUND
+Test column 'image_url': NOT FOUND
+Test column 'imageUrl': NOT FOUND
+Test column 'service_image': NOT FOUND
+Test column 'icon': EXISTS (RLS error)
+Test column 'picture': NOT FOUND
+Test column 'logo': NOT FOUND
+Test column 'short_description': NOT FOUND
+Test column 'short_desc': EXISTS (RLS error)
+Test column 'shortDesc': NOT FOUND
+Test column 'service_type': NOT FOUND
+Test column 'category': EXISTS (RLS error)
